@@ -11,7 +11,7 @@ model: sonnet
 `CLAUDE.md` (стек, модули, команды) → `docs/SPEC.md` §7, §9 → `docs/DESIGN.md` (иконка).
 
 ## M0 — скелет
-- Модули из `CLAUDE.md`, convention plugins в `build-logic/` (android-library, compose, hilt, test), `gradle/libs.versions.toml` с последними стабильными версиями (проверь перед фиксацией).
+- Модули из `settings.gradle.kts` (правила зависимостей — `CLAUDE.md`), convention plugins в `build-logic/` (android-library, compose, hilt, test), `gradle/libs.versions.toml` с последними стабильными версиями (проверь перед фиксацией).
 - ktlint, detekt, Android Lint с `warningsAsErrors` для новых ошибок; Roborazzi; JUnit 5.
 - `AndroidManifest` без `INTERNET`; `minSdk 26`.
 - GitHub Actions: `build.yml` на PR и push в `main` — `./gradlew build ktlintCheck detekt lint test`; `runs-on: self-hosted` с фолбэком на `ubuntu-latest` через матрицу или отдельный job; кеш Gradle.
